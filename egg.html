@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>沙翁 - 六味六記憶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <nav>
+    <ul id="nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="boat noodles.html">艇仔粉</a></li>
+      <li><a href="chicken.html">雞屎藤</a></li>
+      <li><a href="dingdingcandy.html">叮叮糖</a></li>
+      <li><a href="roast.html">街頭栗子車</a></li>
+      <li><a href="coconut.html">糖蔥椰子餅</a></li>
+      <li><a href="egg.html">沙翁</a></li>
+      <li><a href="timeline.html">時間線</a></li>
+      <li><a href="conclusion.html">結論</a></li>
+    </ul>
+    <button onclick="toggleLanguage()">切換中/英</button>
+  </nav>
+
+<section class="food-page">
+  <div class="content-wrapper">
+    <h1 id="title">沙翁：記憶中的聲音</h1>
+    <div class="media-container">
+      <img src="images/egg puff.jpeg" alt="Sugar Egg Puffs">
+      <button onclick="document.getElementById('sound').play()">點擊收聽「softing」聲</button>
+      <audio id="sound" controls>
+        <source src="audio/egg- sound effect.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+</section>
+
+  <main>
+    <h1 id="subtitle">沙翁</h1>
+    <p id="desc">沙翁，又稱「冰花蛋球」，1970–80年代茶餐廳常見甜點，慢火油炸後裹糖，外脆內鬆。</p>
+    <h2 id="reason-title">衰落原因</h2>
+    <p id="reason">製作耗時，需長時間低溫油炸，難以符合現代效率，逐漸被簡單糕點取代。</p>
+    <h2 id="culture-title">文化意義</h2>
+    <p id="culture">象徵時間的寓言，代表香港茶點文化的細膩工藝。</p>
+  </main>
+
+
+  <footer>
+    <p id="footer">© 2026 六味六記憶 | 香港文化旅遊計劃</p>
+  </footer>
+
+  <script>
+    let isChinese = true;
+
+    function toggleLanguage() {
+      const title = document.getElementById("title");
+      const subtitle = document.getElementById("subtitle");
+      const desc = document.getElementById("desc");
+      const reasonTitle = document.getElementById("reason-title");
+      const reason = document.getElementById("reason");
+      const cultureTitle = document.getElementById("culture-title");
+      const culture = document.getElementById("culture");
+      const footer = document.getElementById("footer");
+      const navLinks = document.getElementById("nav").getElementsByTagName("a");
+
+      if (isChinese) {
+      
+        title.textContent = "Sugar Egg Puffs: The Sound of Memory";
+        subtitle.textContent = "Sugar Egg Puffs";
+        desc.textContent = "Also known as 'Crystal Egg Balls', this dessert was common in Hong Kong cafés during the 1970s–80s. Slowly deep-fried and coated with sugar, crispy outside and fluffy inside.";
+        reasonTitle.textContent = "Reasons for Decline";
+        reason.textContent = "Time-consuming preparation requiring long low-temperature frying made it unsuitable for modern efficiency, gradually replaced by simpler pastries.";
+        cultureTitle.textContent = "Cultural Significance";
+        culture.textContent = "A parable of time, representing the delicate craftsmanship of Hong Kong’s dim sum culture.";
+        footer.textContent = "© 2026 SIX FLAVORS · SIX MEMORIES | Hong Kong Cultural Tourism Project";
+
+     
+        navLinks[0].textContent = "Home Page";
+        navLinks[1].textContent = "Boat Noodles";
+        navLinks[2].textContent = "Chicken Poop Vine Pancakes";
+        navLinks[3].textContent = "Ding Ding Candy";
+        navLinks[4].textContent = "Street-side Roast Chestnut Cart";
+        navLinks[5].textContent = "Traditional Candy and Coconut Wrap";
+        navLinks[6].textContent = "Sugar Egg Puffs";
+        navLinks[7].textContent = "Timeline";
+        navLinks[8].textContent = "Conclusion";
+      } else {
+     
+        title.textContent = "沙翁：記憶中的聲音";
+        subtitle.textContent = "沙翁";
+        desc.textContent = "沙翁，又稱「冰花蛋球」，1970–80年代茶餐廳常見甜點，慢火油炸後裹糖，外脆內鬆。";
+        reasonTitle.textContent = "衰落原因";
+        reason.textContent = "製作耗時，需長時間低溫油炸，難以符合現代效率，逐漸被簡單糕點取代。";
+        cultureTitle.textContent = "文化意義";
+        culture.textContent = "象徵時間的寓言，代表香港茶點文化的細膩工藝。";
+        footer.textContent = "© 2026 六味六記憶 | 香港文化旅遊計劃";
+
+      
+        navLinks[0].textContent = "首頁";
+        navLinks[1].textContent = "艇仔粉";
+        navLinks[2].textContent = "雞屎藤";
+        navLinks[3].textContent = "叮叮糖";
+        navLinks[4].textContent = "街頭栗子車";
+        navLinks[5].textContent = "糖蔥椰子餅";
+        navLinks[6].textContent = "沙翁";
+        navLinks[7].textContent = "時間線";
+        navLinks[8].textContent = "結論";
+      }
+
+      isChinese = !isChinese;
+    }
+  </script>
+</body>
+</html>

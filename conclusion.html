@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>結論 - 六味六記憶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <nav>
+    <ul id="nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="boat noodles.html">艇仔粉</a></li>
+      <li><a href="chicken.html">雞屎藤</a></li>
+      <li><a href="dingdingcandy.html">叮叮糖</a></li>
+      <li><a href="roast.html">街頭栗子車</a></li>
+      <li><a href="coconut.html">糖蔥椰子餅</a></li>
+      <li><a href="egg.html">沙翁</a></li>
+      <li><a href="timeline.html">時間線</a></li>
+      <li><a href="conclusion.html">結論</a></li>
+    </ul>
+    <button onclick="toggleLanguage()">切換中/英</button>
+  </nav>
+
+ 
+  <main>
+    <h1 id="title">結論：記憶不應消失於街角</h1>
+    <p id="para1">
+      六味六記憶，每一款消失中的街頭美食都帶走一段不可替代的城市故事。
+      從漁民生活到移民工藝，從鄉村季節到茶餐廳文化，這些味道編織了香港的文化身份。
+    </p>
+    <p id="para2">
+      我們無法阻止時間的流逝，但我們能選擇如何記住。透過這個網站，
+      希望更多人能理解並珍惜香港獨特的「非物質文化遺產」，
+      讓這些街角的回憶得以延續。
+    </p>
+
+    <h2 id="call-title">呼籲</h2>
+    <p id="call-text">
+      請支持本地文化保存，分享你與這些美食的故事，讓更多人看見香港的真實風味。
+    </p>
+
+   
+    <div class="memory-share">
+      <p id="share-text">📸 你也有關於這些美食的回憶嗎？</p>
+      <button id="share-btn">分享我的故事</button>
+    </div>
+  </main>
+
+  
+  <footer>
+    <p id="footer">© 2026 六味六記憶 | 香港文化旅遊計劃</p>
+  </footer>
+
+  <script>
+    let isChinese = true;
+
+    function toggleLanguage() {
+      const title = document.getElementById("title");
+      const para1 = document.getElementById("para1");
+      const para2 = document.getElementById("para2");
+      const callTitle = document.getElementById("call-title");
+      const callText = document.getElementById("call-text");
+      const shareText = document.getElementById("share-text");
+      const shareBtn = document.getElementById("share-btn");
+      const footer = document.getElementById("footer");
+      const navLinks = document.getElementById("nav").getElementsByTagName("a");
+
+      if (isChinese) {
+        
+        title.textContent = "Conclusion: Memories Should Not Vanish at Street Corners";
+        para1.textContent = "Six Flavors · Six Memories — each disappearing street food carries an irreplaceable urban story. From fisherfolk life to migrant crafts, from rural seasons to café culture, these flavors weave Hong Kong’s cultural identity.";
+        para2.textContent = "We cannot stop the passage of time, but we can choose how to remember. Through this website, we hope more people will understand and cherish Hong Kong’s unique intangible cultural heritage, allowing these street-corner memories to endure.";
+        callTitle.textContent = "Appeal";
+        callText.textContent = "Please support local cultural preservation. Share your stories with these foods so more people can experience Hong Kong’s authentic flavors.";
+        shareText.textContent = "📸 Do you also have memories of these foods?";
+        shareBtn.textContent = "Share My Story";
+        footer.textContent = "© 2026 SIX FLAVORS · SIX MEMORIES | Hong Kong Cultural Tourism Project";
+
+        
+        navLinks[0].textContent = "Home Page";
+        navLinks[1].textContent = "Boat Noodles";
+        navLinks[2].textContent = "Chicken Poop Vine Pancakes";
+        navLinks[3].textContent = "Ding Ding Candy";
+        navLinks[4].textContent = "Street-side Roast Chestnut Cart";
+        navLinks[5].textContent = "Traditional Candy and Coconut Wrap";
+        navLinks[6].textContent = "Sugar Egg Puffs";
+        navLinks[7].textContent = "Timeline";
+        navLinks[8].textContent = "Conclusion";
+      } else {
+        
+        title.textContent = "結論：記憶不應消失於街角";
+        para1.textContent = "六味六記憶，每一款消失中的街頭美食都帶走一段不可替代的城市故事。從漁民生活到移民工藝，從鄉村季節到茶餐廳文化，這些味道編織了香港的文化身份。";
+        para2.textContent = "我們無法阻止時間的流逝，但我們能選擇如何記住。透過這個網站，希望更多人能理解並珍惜香港獨特的「非物質文化遺產」，讓這些街角的回憶得以延續。";
+        callTitle.textContent = "呼籲";
+        callText.textContent = "請支持本地文化保存，分享你與這些美食的故事，讓更多人看見香港的真實風味。";
+        shareText.textContent = "📸 你也有關於這些美食的回憶嗎？";
+        shareBtn.textContent = "分享我的故事";
+        footer.textContent = "© 2026 六味六記憶 | 香港文化旅遊計劃";
+
+       
+        navLinks[0].textContent = "首頁";
+        navLinks[1].textContent = "艇仔粉";
+        navLinks[2].textContent = "雞屎藤";
+        navLinks[3].textContent = "叮叮糖";
+        navLinks[4].textContent = "街頭栗子車";
+        navLinks[5].textContent = "糖蔥椰子餅";
+        navLinks[6].textContent = "沙翁";
+        navLinks[7].textContent = "時間線";
+        navLinks[8].textContent = "結論";
+      }
+
+      isChinese = !isChinese;
+    }
+  </script>
+</body>
+</html>

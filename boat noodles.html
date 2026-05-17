@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>艇仔粉 - 六味六記憶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <ul id="nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="boat noodles.html">艇仔粉</a></li>
+      <li><a href="chicken.html">雞屎藤</a></li>
+      <li><a href="dingdingcandy.html">叮叮糖</a></li>
+      <li><a href="roast.html">街頭栗子車</a></li>
+      <li><a href="coconut.html">糖蔥椰子餅</a></li>
+      <li><a href="egg.html">沙翁</a></li>
+      <li><a href="timeline.html">時間線</a></li>
+      <li><a href="conclusion.html">結論</a></li>
+    </ul>
+    <button onclick="toggleLanguage()">切換中/英</button>
+  </nav>
+
+  <section class="food-page">
+    <div class="content-wrapper">
+      <h1 id="title">艇仔粉：記憶中的聲音</h1>
+      <div class="media-container">
+        <img src="images/boat noodles.jpeg" alt="boat noodles">
+        <button onclick="document.getElementById('sound').play()">點擊收聽「shuiii」聲</button>
+        <audio id="sound" controls>
+          <source src="audio/boat noodles - sound effect.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <h1 id="subtitle">艇仔粉</h1>
+    <p id="desc">艇仔粉源自香港漁民的水上餐檔，1960–1980年代最為盛行。漁民在避風塘以小艇售賣粉麵、粥品，形成獨特的「水上大排檔」。</p>
+    <h2 id="reason-title">衰落原因</h2>
+    <p id="reason">漁民搬上岸、漁業衰退，加上食環署嚴格管制，令船仔粉檔幾近消失。</p>
+    <h2 id="culture-title">文化意義</h2>
+    <p id="culture">艇仔粉是唯一直接連結香港漁民文化的街頭美食，見證了漁民生活由水到陸的轉變。</p>
+  </main>
+
+  <footer>
+    <p id="footer">© 2026 六味六記憶 | 香港文化旅遊計劃</p>
+  </footer>
+
+  <script>
+    let isChinese = true;
+
+    function toggleLanguage() {
+      const title = document.getElementById("title");
+      const subtitle = document.getElementById("subtitle");
+      const desc = document.getElementById("desc");
+      const reasonTitle = document.getElementById("reason-title");
+      const reason = document.getElementById("reason");
+      const cultureTitle = document.getElementById("culture-title");
+      const culture = document.getElementById("culture");
+      const footer = document.getElementById("footer");
+      const nav = document.getElementById("nav").getElementsByTagName("a");
+
+      if (isChinese) {
+        
+        title.textContent = "Boat Noodles: The Sound of Memory";
+        subtitle.textContent = "Boat Noodles";
+        desc.textContent = "Boat noodles originated from Hong Kong's boat dwellers, most popular during the 1960s–1980s.";
+        reasonTitle.textContent = "Reasons for Decline";
+        reason.textContent = "Fishermen moved ashore, the fishing industry declined, and strict regulations nearly wiped out boat noodle stalls.";
+        cultureTitle.textContent = "Cultural Significance";
+        culture.textContent = "Boat noodles uniquely connect Hong Kong’s fisherfolk culture, witnessing the shift from water to land.";
+        footer.textContent = "© 2026 SIX FLAVORS · SIX MEMORIES | Hong Kong Cultural Tourism Project";
+
+        
+        nav[0].textContent = "Home Page";
+        nav[1].textContent = "Boat Noodles";
+        nav[2].textContent = "Chicken Poop Vine Pancakes";
+        nav[3].textContent = "Ding Ding Candy";
+        nav[4].textContent = "Street-side Roast Chestnut Cart";
+        nav[5].textContent = "Traditional Candy and Coconut Wrap";
+        nav[6].textContent = "Sugar Egg Puffs";
+        nav[7].textContent = "Timeline";
+        nav[8].textContent = "Conclusion";
+      } else {
+        
+        title.textContent = "艇仔粉：記憶中的聲音";
+        subtitle.textContent = "艇仔粉";
+        desc.textContent = "艇仔粉源自香港漁民的水上餐檔，1960–1980年代最為盛行。漁民在避風塘以小艇售賣粉麵、粥品，形成獨特的「水上大排檔」。";
+        reasonTitle.textContent = "衰落原因";
+        reason.textContent = "漁民搬上岸、漁業衰退，加上食環署嚴格管制，令船仔粉檔幾近消失。";
+        cultureTitle.textContent = "文化意義";
+        culture.textContent = "艇仔粉是唯一直接連結香港漁民文化的街頭美食，見證了漁民生活由水到陸的轉變。";
+        footer.textContent = "© 2026 六味六記憶 | 香港文化旅遊計劃";
+
+        
+        nav[0].textContent = "首頁";
+        nav[1].textContent = "艇仔粉";
+        nav[2].textContent = "雞屎藤";
+        nav[3].textContent = "叮叮糖";
+        nav[4].textContent = "街頭栗子車";
+        nav[5].textContent = "糖蔥椰子餅";
+        nav[6].textContent = "沙翁";
+        nav[7].textContent = "時間線";
+        nav[8].textContent = "結論";
+      }
+
+      isChinese = !isChinese;
+    }
+  </script>
+</body>
+</html>

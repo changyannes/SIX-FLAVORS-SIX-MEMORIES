@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>糖蔥餅 - 六味六記憶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <nav>
+ 
+  <ul id="nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="boat noodles.html">艇仔粉</a></li>
+      <li><a href="chicken.html">雞屎藤</a></li>
+      <li><a href="dingdingcandy.html">叮叮糖</a></li>
+      <li><a href="roast.html">街頭栗子車</a></li>
+      <li><a href="coconut.html">糖蔥椰子薄餅</a></li>
+      <li><a href="egg.html">沙翁</a></li>
+      <li><a href="timeline.html">時間線</a></li>
+      <li><a href="conclusion.html">結論</a></li>
+    </ul>
+    <button onclick="toggleLanguage()">切換中/英</button>
+ </nav>
+
+ <section class="food-page">
+  <div class="content-wrapper">
+    <h1 id="title">糖蔥餅：記憶中的聲音</h1>
+    <div class="media-container">
+      <img src="images/cocount.jpeg" alt="coconut wrap">
+      <button onclick="document.getElementById('sound').play()">點擊收聽「crunching」聲</button>
+      <audio id="sound" controls>
+        <source src="audio/cocount - Sound Effect (HD).mp3" type="audio/mpeg">
+      </audio>
+    </div>
+  </div>
+ </section>
+
+ <main>
+    <h1 id="subtitle">糖蔥餅</h1>
+    <p id="desc">潮汕移民帶來的糖拉絲技藝，將糖蔥、椰絲、芝麻與花生粉包裹於薄餅中，香脆可口。</p>
+    <h2 id="reason-title">衰落原因</h2>
+    <p id="reason">製作技術難度高，需高溫拉糖，年輕人不願承接，加上現代零食取代。</p>
+    <h2 id="culture-title">文化意義</h2>
+    <p id="culture">承載潮汕移民史與非物質文化遺產，僅餘少數師傅仍掌握此技藝。</p>
+ </main>
+
+
+ <footer>
+    <p id="footer">© 2026 六味六記憶 | 香港文化旅遊計劃</p>
+ </footer>
+
+ <script>
+   let isChinese = true;
+
+   function toggleLanguage() {
+     const title = document.getElementById("title");
+     const subtitle = document.getElementById("subtitle");
+     const desc = document.getElementById("desc");
+     const reasonTitle = document.getElementById("reason-title");
+     const reason = document.getElementById("reason");
+     const cultureTitle = document.getElementById("culture-title");
+     const culture = document.getElementById("culture");
+     const footer = document.getElementById("footer");
+     const navLinks = document.getElementById("nav").getElementsByTagName("a");
+
+     if (isChinese) {
+       
+       title.textContent = "Traditional Candy and Coconut Wrap: The Sound of Memory";
+       subtitle.textContent = "Traditional Candy and Coconut Wrap";
+       desc.textContent = "Brought by Chaozhou immigrants, this craft involves pulling sugar into threads, wrapping with coconut shreds, sesame, and peanut powder inside a thin pancake, creating a crispy delight.";
+       reasonTitle.textContent = "Reasons for Decline";
+       reason.textContent = "The technique is difficult, requiring high-temperature sugar pulling. Younger generations are unwilling to inherit it, and modern snacks have replaced it.";
+       cultureTitle.textContent = "Cultural Significance";
+       culture.textContent = "Carries the history of Chaozhou immigrants and intangible cultural heritage, with only a few masters still preserving the craft.";
+       footer.textContent = "© 2026 SIX FLAVORS · SIX MEMORIES | Hong Kong Cultural Tourism Project";
+
+       
+       navLinks[0].textContent = "Home Page";
+       navLinks[1].textContent = "Boat Noodles";
+       navLinks[2].textContent = "Chicken Poop Vine Pancakes";
+       navLinks[3].textContent = "Ding Ding Candy";
+       navLinks[4].textContent = "Street-side Roast Chestnut Cart";
+       navLinks[5].textContent = "Traditional Candy and Coconut Wrap";
+       navLinks[6].textContent = "Sugar Egg Puffs";
+       navLinks[7].textContent = "Timeline";
+       navLinks[8].textContent = "Conclusion";
+     } else {
+       
+       title.textContent = "糖蔥餅：記憶中的聲音";
+       subtitle.textContent = "糖蔥餅";
+       desc.textContent = "潮汕移民帶來的糖拉絲技藝，將糖蔥、椰絲、芝麻與花生粉包裹於薄餅中，香脆可口。";
+       reasonTitle.textContent = "衰落原因";
+       reason.textContent = "製作技術難度高，需高溫拉糖，年輕人不願承接，加上現代零食取代。";
+       cultureTitle.textContent = "文化意義";
+       culture.textContent = "承載潮汕移民史與非物質文化遺產，僅餘少數師傅仍掌握此技藝。";
+       footer.textContent = "© 2026 六味六記憶 | 香港文化旅遊計劃";
+
+       
+       navLinks[0].textContent = "首頁";
+       navLinks[1].textContent = "艇仔粉";
+       navLinks[2].textContent = "雞屎藤";
+       navLinks[3].textContent = "叮叮糖";
+       navLinks[4].textContent = "街頭栗子車";
+       navLinks[5].textContent = "糖蔥椰子餅";
+       navLinks[6].textContent = "沙翁";
+       navLinks[7].textContent = "時間線";
+       navLinks[8].textContent = "結論";
+     }
+
+     isChinese = !isChinese;
+   }
+ </script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+  <meta charset="UTF-8">
+  <title>炒栗子檔 - 六味六記憶</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <nav>
+    <ul id="nav">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="boat noodles.html">艇仔粉</a></li>
+      <li><a href="chicken.html">雞屎藤</a></li>
+      <li><a href="dingdingcandy.html">叮叮糖</a></li>
+      <li><a href="roast.html">街頭炒栗子檔</a></li>
+      <li><a href="coconut.html">糖蔥椰子餅</a></li>
+      <li><a href="egg.html">沙翁</a></li>
+      <li><a href="timeline.html">時間線</a></li>
+      <li><a href="conclusion.html">結論</a></li>
+    </ul>
+    <button onclick="toggleLanguage()">切換中/英</button>
+  </nav>
+
+  <section class="food-page">
+    <div class="content-wrapper">
+      <h1 id="title">街頭炒栗子檔：記憶中的聲音</h1>
+      <div class="media-container">
+        <img src="images/roast.jpeg" alt="Roast Chestnut Stall">
+        <button onclick="document.getElementById('sound').play()">點擊收聽「sha」聲</button>
+        <audio id="sound" controls>
+          <source src="audio/roast.mp3" type="audio/mpeg">
+        </audio>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <h1 id="subtitle">街頭炒栗子檔</h1>
+    <p id="desc">秋冬時分，街角飄來炒栗子、烤番薯與鹽焗蛋的香氣，是學生與上班族的溫暖回憶。</p>
+    <h2 id="reason-title">衰落原因</h2>
+    <p id="reason">食環署管制與環保政策令炭火小販大幅減少，現僅餘少數持牌老販。</p>
+    <h2 id="culture-title">文化意義</h2>
+    <p id="culture">象徵季節性街頭溫暖，連結香港人共同的秋冬味覺記憶。</p>
+  </main>
+  
+  <footer>
+    <p id="footer">© 2026 六味六記憶 | 香港文化旅遊計劃</p>
+  </footer>
+
+  <script>
+    let isChinese = true;
+
+    function toggleLanguage() {
+      const title = document.getElementById("title");
+      const subtitle = document.getElementById("subtitle");
+      const desc = document.getElementById("desc");
+      const reasonTitle = document.getElementById("reason-title");
+      const reason = document.getElementById("reason");
+      const cultureTitle = document.getElementById("culture-title");
+      const culture = document.getElementById("culture");
+      const footer = document.getElementById("footer");
+      const navLinks = document.getElementById("nav").getElementsByTagName("a");
+
+      if (isChinese) {
+      
+        title.textContent = "Street-side Roast Chestnut Stall: The Sound of Memory";
+        subtitle.textContent = "Street-side Roast Chestnut Stall";
+        desc.textContent = "In autumn and winter, the aroma of roasted chestnuts, sweet potatoes, and salted eggs filled street corners, a warm memory for students and office workers.";
+        reasonTitle.textContent = "Reasons for Decline";
+        reason.textContent = "Government regulations and environmental policies greatly reduced charcoal vendors, leaving only a few licensed elders.";
+        cultureTitle.textContent = "Cultural Significance";
+        culture.textContent = "Symbolizes seasonal street warmth, connecting Hong Kong people with shared autumn and winter taste memories.";
+        footer.textContent = "© 2026 SIX FLAVORS · SIX MEMORIES | Hong Kong Cultural Tourism Project";
+
+       
+        navLinks[0].textContent = "Home Page";
+        navLinks[1].textContent = "Boat Noodles";
+        navLinks[2].textContent = "Chicken Poop Vine Pancakes";
+        navLinks[3].textContent = "Ding Ding Candy";
+        navLinks[4].textContent = "Street-side Roast Chestnut Stall";
+        navLinks[5].textContent = "Traditional Candy and Coconut Wrap";
+        navLinks[6].textContent = "Sugar Egg Puffs";
+        navLinks[7].textContent = "Timeline";
+        navLinks[8].textContent = "Conclusion";
+      } else {
+        
+        title.textContent = "街頭炒栗子檔：記憶中的聲音";
+        subtitle.textContent = "街頭炒栗子檔";
+        desc.textContent = "秋冬時分，街角飄來炒栗子、烤番薯與鹽焗蛋的香氣，是學生與上班族的溫暖回憶。";
+        reasonTitle.textContent = "衰落原因";
+        reason.textContent = "食環署管制與環保政策令炭火小販大幅減少，現僅餘少數持牌老販。";
+        cultureTitle.textContent = "文化意義";
+        culture.textContent = "象徵季節性街頭溫暖，連結香港人共同的秋冬味覺記憶。";
+        footer.textContent = "© 2026 六味六記憶 | 香港文化旅遊計劃";
+
+       
+        navLinks[0].textContent = "首頁";
+        navLinks[1].textContent = "艇仔粉";
+        navLinks[2].textContent = "雞屎藤";
+        navLinks[3].textContent = "叮叮糖";
+        navLinks[4].textContent = "街頭炒栗子檔";
+        navLinks[5].textContent = "糖蔥椰子餅";
+        navLinks[6].textContent = "沙翁";
+        navLinks[7].textContent = "時間線";
+        navLinks[8].textContent = "結論";
+      }
+
+      isChinese = !isChinese;
+    }
+  </script>
+</body>
+</html>

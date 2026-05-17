@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<div class="timeline-wrap">
+    <h2>Time Line of HK Traditional Food</h2>
+    <link rel="stylesheet" href="style.css">
+
+ <nav>
+  <ul>
+      <li><a href="index.html">Home Page</a></li>
+      <li><a href="boat noodles.html">Boat Noodles</a></li>
+      <li><a href="chicken.html">Chicken Poop Vine Pancakes</a></li>
+      <li><a href="dingdingcandy.html">Ding Ding Candy</a></li>
+      <li><a href="roast.html">Street-side Roast Chestnut Cart</a></li>
+      <li><a href="coconut.html">Traditional Candy and Coconut Wrap</a></li>
+      <li><a href="egg.html">Sugar Egg Puffs</a></li>
+      <li><a href="timeline.html">Timeline</a></li>
+      <li><a href="conclusion.html">Conclusion</a></li>
+
+    </ul>
+    </nav>
+     
+
+    
+    <input type="range" min="1950" max="2025" value="1950" step="5" id="timeSlider">
+    <div class="year-show">時期：<span id="showYear">1950 - 1970</span></div>
+
+    
+    <div class="timeline-content">
+        <h3 id="foodTitle">艇仔粉 ・ 雞屎藤</h3>
+        <p id="foodText"></p>
+    </div>
+</div>
+
+<style>
+#timeSlider{
+    width: 75%;
+    height: 20px;
+    cursor: pointer;}
+    .year-show{
+    text-align: center;
+    font-size: 16px;
+    color: #c0392b;
+    font-weight: bold;
+    margin: 15px 0;
+}
+.timeline-content{
+    padding: 15px;
+    background: #fff;
+    border-radius: 8px;
+}
+</style>
+
+<script>
+const timeData = [
+    {
+        start: 1950,
+        end: 1970,
+        year: "1950 - 1970",
+        title: "艇仔粉・ 雞屎藤",
+        text: "五六十年代香港漁民文化興盛，避風塘小艇售賣嘅船仔粉，係水上居民日常主食。雞屎藤餅為鄉郊傳統節氣小食，利用天然草本製作，樸實簡單，是早期香港平民特色點心。"
+    },
+    {
+        start: 1971,
+        end: 1985,
+        year: "1970 - 1985",
+        title: "叮叮糖 ・ 糖蔥餅",
+        text: "七至八十年代街頭小販盛行，叮叮糖以敲擊聲作為招牌，麥芽糖香甜煙韌，成為兒童經典零食。糖蔥薄餅香脆清甜，攤檔遍布大街小巷，是當時極受歡迎嘅平價街頭小食。"
+    },
+    {
+        start: 1986,
+        end: 2000,
+        year: "1985 - 2000",
+        title: "炒栗子 ・ 沙翁",
+        text: "八十年代至千禧年，秋冬季節嘅炒栗子攤檔成為街頭標誌，香氣濃郁。糖蛋沙翁外層滿佈砂糖，口感蓬鬆，常見於舊式茶樓與街頭小食檔，屬港式經典甜點。"
+    },
+    {
+        start: 2001,
+        end: 2015,
+        year: "2000 - 2015",
+        title: "六款小食逐漸式微",
+        text: "城市急速發展，加上小販管制加嚴，水上檔口消失、手工技藝老化，船仔粉、丁丁糖、糖蔥薄餅、傳統炒栗子等攤位大量減少，傳統飲食文化慢慢淡出市面。"
+    },
+    {
+        start: 2016,
+        end: 2025,
+        year: "2015 - 至今",
+        title: "傳統小食文化復興",
+        text: "近年本土文化保育意識提升，舊式香港小食重新被重視。師傅保留手工做法，六大傳統小食以小店、文創方式重新出現，保存香港獨特市井飲食歷史與集體回憶。"
+    }
+];
+
+
+let slider = document.getElementById("timeSlider");
+let showYear = document.getElementById("showYear");
+let foodTitle = document.getElementById("foodTitle");
+let foodText = document.getElementById("foodText");
+
+
+function changeContent(num){
+    for(let i = 0; i < timeData.length; i++){
+        if(num >= timeData[i].start && num <= timeData[i].end){
+            showYear.textContent = timeData[i].year;
+            foodTitle.textContent = timeData[i].title;
+            foodText.textContent = timeData[i].text;
+        }
+    }
+}
+
+
+slider.addEventListener("input",function(){
+    let nowYear = parseInt(slider.value);
+    changeContent(nowYear);
+});
+
+
+changeContent(1950);
+</script>
